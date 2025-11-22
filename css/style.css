@@ -1,0 +1,125 @@
+/* STYLE LOGIN */
+.wrapper-login {
+    height: 100vh;
+}
+
+#loginForm {
+    background-color: #073763;
+}
+
+
+/* STYLE DASHBOARD */
+.brand {
+    background-color: #0a3053;
+}
+
+.content {
+    margin-top: -8px;
+}
+
+.content .row {
+    height: 85vh;
+}
+
+.statistik-penjualan {
+    list-style: none;
+    gap: 70px;
+}
+
+.statistik-penjualan li {
+    padding: 10px 20px;
+    color: white;
+    height: 120px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.riwayat-transaksi h1 {
+    font-size: 2.2em;
+    color: #073763;
+}
+
+.menu {
+    background-color: #0a3053;
+}
+
+.menu .btn-logout {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.menu .btn-logout a {
+    width: 200px;
+}
+
+.menu .row ul {
+    list-style: none;
+}
+
+.menu .row ul li a {
+    text-decoration: none;
+}
+
+/* STYLE TRANSAKSI */
+.input-form h1 {
+    font-size: 3.2em;
+    color: #073763;
+}
+
+.input-form {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -20px;
+}
+
+.input-form label {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #073763;
+}
+
+.input-form input {
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 5px;
+}
+
+.form-select option {
+    width: 600px;
+    height: 40px;
+}
+
+
+/* STYLE DATA BARANG */
+.title-page h1 {
+    color: #073763;
+}
+
+.search-bar input {
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 5px;
+}
+
+.search-bar button {
+    height: 40px;
+    width: 50px;
+    background-color: transparent;
+}
+
+.search-bar button:hover {
+    background-color: green;
+    color: white;
+}
+
+.search-bar .bi-search {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+
+/* STYLE DAFTAR BELANJA */
