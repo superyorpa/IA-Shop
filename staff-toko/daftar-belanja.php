@@ -254,7 +254,7 @@ if (isset($_GET['print'])) {
 <body>
 
 <header class="brand">
-    <h1 class="text-center text-white p-4 fw-semibold">Warung Ibu Agus</h1>
+    <h1 class="text-center text-white p-4 fw-semibold">Toko Ibu Agus</h1>
 </header>
 
 <div class="container-fluid wrapper-dashboard">

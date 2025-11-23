@@ -42,7 +42,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['tambah'])) {
             $pesan = "⚠️ Stok tidak mencukupi! Sisa stok: $stok_sekarang";
         } else {
             $total = $jumlah * $harga;
-            $tanggal_transaksi = $tanggal . " " . date("H:i:s");
+            $waktu = $_POST['waktu'];
+            $tanggal_transaksi = "$tanggal $waktu";
 
             // Simpan transaksi
             $insert = "INSERT INTO transaksi (tanggal_transaksi, id_barang, jumlah, total_harga)
@@ -144,7 +145,7 @@ if (isset($_GET['export'])) {
 <body>
 
     <header class="brand">
-       <h1 class="text-center text-white p-4 fw-semibold">Warung Ibu Agus</h1>
+       <h1 class="text-center text-white p-4 fw-semibold">Toko Ibu Agus</h1>
    </header>
 
    <div class="container-fluid wrapper-dashboard">
@@ -153,6 +154,8 @@ if (isset($_GET['export'])) {
             <div class="col-md-10 transaksi">
                 <h1 class="p-4 fw-bold">Transaksi</h1>
                 <form action="" method="POST">
+                <input type="hidden" name="waktu" id="waktu">
+
                 <div class="input-form input-transaksi px-4 d-flex">
                     <div class="tanggal">
                         <label for="tanggal" class="mb-2">Tanggal</label> <br>
@@ -245,13 +248,22 @@ if (isset($_GET['export'])) {
                     </ul>
                     <div class="btn-logout">
                          <a href="logout.php" class="btn btn-danger"
-                            onclick="return confirm('Yakin mau logout, bro?')">Logout</a>
+                            onclick="return confirm('Yakin mau logout?')">Logout</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
    </div>
+
+   <script>
+    document.querySelector("form").addEventListener("submit", function() {
+        const now = new Date();
+        const jam = now.toLocaleTimeString('en-GB', { hour12: false }); // Format HH:MM:SS
+        document.getElementById("waktu").value = jam;
+    });
+    </script>
+
 
     <script src="../js/script.js"></script>
     <script src="../js/popper.min.js"></script>

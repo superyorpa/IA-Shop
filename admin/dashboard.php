@@ -74,7 +74,7 @@ while ($row = mysqli_fetch_assoc($chart_result)) {
 <body>
  
 <header class="brand">
-   <h1 class="text-center text-white p-4 fw-semibold">Warung Ibu Agus</h1>
+   <h1 class="text-center text-white p-4 fw-semibold">Toko Ibu Agus</h1>
 </header>
 
 <div class="container-fluid wrapper-dashboard">
@@ -153,7 +153,7 @@ while ($row = mysqli_fetch_assoc($chart_result)) {
                 </ul>
                 <div class="btn-logout">
                     <a href="logout.php" class="btn btn-danger"
-                       onclick="return confirm('Yakin mau logout, bro?')">Logout</a>
+                       onclick="return confirm('Yakin mau logout?')">Logout</a>
                 </div>
             </div>
         </div>
